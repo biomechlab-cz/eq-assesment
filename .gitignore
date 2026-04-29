@@ -1,0 +1,32 @@
+# Data (download from Mendeley)
+data/
+
+# Generated outputs
+experiments/sota/results/
+plots/*.pdf
+plots/*.png
+manuscript/main.aux
+manuscript/main.bbl
+manuscript/main.blg
+manuscript/main.log
+manuscript/main.out
+manuscript/main.pdf
+manuscript/main.synctex.gz
+diagrams/*.aux
+diagrams/*.log
+diagrams/*.pdf
+diagrams/*.synctex.gz
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.ipynb_checkpoints/
+
+# Editor / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
